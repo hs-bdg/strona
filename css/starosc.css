@@ -1,7 +1,72 @@
+/*
+STAROŚĆ CSS THEME
+Inspirowany Windowsem 2000 i czasami, gdy wszyscy byliśmy młodsi i piękniejsi
+Copyleft 2026, Hackerspace Bydgoszcz
+autor: czas
+Czego tu szukasz hakerze?
+*/
+
+@font-face {
+  font-family: "Times New Roman";
+  src: url("../font/times.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Times New Roman";
+  src: url("../font/timesbd.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Times New Roman";
+  src: url("../font/timesbi.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Times New Roman";
+  src: url("../font/timesi.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Verdana";
+  src: url("../font/verdana.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Verdana";
+  src: url("../font/verdanab.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Verdana";
+  src: url("../font/verdanai.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Verdana";
+  src: url("../font/verdanaz.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* sue me, i don't care */
+
+:root {
+    --main-font: 'Verdana';
+    --heading-font: 'Times New Roman';
+}
+
 body {
-  font-family: Verdana, Tahoma, Segoe UI, sans;
+  font-family:var(--main-font);
   background: white;
-  background-image: url("../img/ladne.bmp"), url("../img/wvnet.gif");
+  background-image: url("../img/naroznik.png"), url("../img/naroznik_prawy.gif");
   background-position: left top, right bottom;
   background-attachment: fixed;
   background-position-x: top;
@@ -12,16 +77,20 @@ a {
   color: blue;
 }
 p.ask {
-  font-family: Times New Roman;
+  font-family:var(--heading-font);
   font-style: italic;
   font-weight: bold;
   font-size: 160%;
 }
 p.ans {
-  font-family: Verdana;
+  font-family:var(--main-font);
 }
 .cover {
   width: 900px;
+}
+
+h1 {
+  font-family:var(--main-font);
 }
 
 .didyouknow{
@@ -59,7 +128,7 @@ img.zaroweczka{
 }
 
 .lead2{
-  font-family: 'Times New Roman', Times, serif;
+  font-family:var(--heading-font);
   font-weight: bold;
   font-size:150%;
   font-style: italic;
@@ -74,4 +143,9 @@ img.zaroweczka{
 .inner{
   margin-top:10px;
   padding: 0 1.5rem;
+}
+
+.dotted{
+  border-left:10px dotted rgb(0, 17, 255);
+  padding-left:15px;
 }
