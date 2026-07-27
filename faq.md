@@ -1,23 +1,5 @@
-<!DOCTYPE html>
-<html lang="pl">
-
-<head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-	<meta name="description" content="">
-	<title>Hackerpsace Bydgoszcz</title>
-	<link rel="stylesheet" href="css/starosc.css">
-	<link rel="stylesheet" href="css/cover.css">
-	<link rel='icon' type='image/x-icon' href='img/favicon.png' /> </head>
-
-<body class="text-center">
-	<a href="https://hsbdg.pl"><img src="img/logo/hackerspace_logo_full_t.png" style="margin-left:20px; margin-top:20px; height: 3rem;" alt="windows 2000 <3" /></a>
-	<br>
-	<img style="padding: 0 1.5rem;" src="img/paseczek.png">
-	<br>
-	<main role="main" class="inner cover">
 		<div class="menu"> <a href="index.html">Strona główna</a> | <a href="aktualnosci.html">Aktualności</a> | <a href="status.html">Postęp</a> | <b>Często zadawane pytania</b> | <a href="promocja.html">Promocja</a> | <a href="kontakt.html">Kontakt</a> </div>
-		<h1 class="cover-heading"><img src="img/w2k_help_3_48x48x4.png"> Najczęściej zadawane pytania</h1>
+		<h1 class="cover-heading"><img src="_img/w2k_help_3_48x48x4.png"> Najczęściej zadawane pytania</h1>
 		<p class="ask">Co to jest Hackerspace?</p>
 		<p class="ans"> <a href="https://pl.wikipedia.org/wiki/Hackerspace">Hackerspace</a> to miejsce, w którym osoby zainteresowane informatyką i nowymi technologiami mogą się spotkać i wspólnie wspólpracować tworząc i rozwijając przeróżne projekty. Miejsca tego typu występują w większych miastach w Polsce: w Łodzi, Krakowie, Wrocławiu, Gdańsku... Bydgoszcz takiego miejsca nie ma. <b>Jeszcze.</b> </p>
 		<p class="ask">Kto może się przyłączyć?</p>
@@ -34,17 +16,3 @@
 			<br> Myślę że to dobry pomysł, ponieważ przyniósłby takiemu miejscu większego prestiżu oraz poważania. Poważania w bydgoskim społeczeństwie, które o hackerspejsach słyszało tylko z legend.
 			<br>
 			<br> <b>Podsumowując:</b> widzę bydgoski hackerspace jako tygiel intelektualistów promujący ciekawe zainteresowania. Miejsce, w którym możnaby prowadzić warsztaty zajęciowe a po godzinach urządzać zajadłe dyskusje o wyższości vima nad emacsem lub odwrotnie.
-	</main>
-	<footer class="foot">
-		<div class="inner">
-			<br>
-			<a href="https://vscodium.com/"> <img src="img/FRONTPAG.gif"> </a>
-			<a href="https://www.waterfox.com"> <img src="img/iexplorer.gif"> </a>
-			<a href="https://kernel.org"> <img src="img/gnu-linux.gif"> </a>
-			<a href="https://openbsd.org/"> <img src="img/redhat2.gif"> </a>
-			<p style="font-family:Times New Roman; font-style: italic">Served to you by an <a href="https://openbsd.org/">OpenBSD-Powered</a> server. </p>
-		</div>
-	</footer>
-</body>
-
-</html>

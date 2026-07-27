@@ -1,3 +1,92 @@
+.bd-placeholder-img {
+  font-size: 1.125rem;
+  text-anchor: middle;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+@media (min-width: 768px) {
+  .bd-placeholder-img-lg {
+    font-size: 3.5rem;
+  }
+}
+
+.dropdown-item,
+.btn-secondary,
+.btn-secondary:hover,
+.btn-secondary:focus {
+  text-shadow: none;
+  background-color: #fff;
+  border: 0.05rem solid #fff;
+  margin-top: 10px;
+}
+
+.cover-container {
+  max-width: 42em;
+}
+
+.masthead {
+  margin-bottom: 3rem;
+}
+
+.masthead-brand {
+  margin-bottom: 1rem;
+}
+
+.nav-masthead .nav-link {
+  padding: 0.25rem 0;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.5);
+  background-color: transparent;
+  border-bottom: 0.25rem solid transparent;
+}
+
+.nav-masthead .nav-link:hover,
+.nav-masthead .nav-link:focus {
+  border-bottom-color: rgba(255, 255, 255, 0.25);
+}
+
+.nav-masthead .nav-link + .nav-link {
+  margin-left: 1rem;
+}
+
+.nav-masthead .active {
+  color: #fff;
+  border-bottom-color: #fff;
+}
+
+@media (min-width: 48em) {
+  .masthead-brand {
+    float: left;
+  }
+  .nav-masthead {
+    float: right;
+  }
+}
+
+.cover {
+  padding: 0 1.5rem;
+}
+.cover .btn-lg {
+  padding: 0.75rem 1.25rem;
+  font-weight: 700;
+}
+
+.alert {
+  text-shadow: none !important;
+}
+
+h1 a {
+  text-decoration: underline;
+}
+
+.mastfoot {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+
 /*
 STAROŚĆ CSS THEME
 Inspirowany Windowsem 2000 i czasami, gdy wszyscy byliśmy młodsi i piękniejsi
@@ -8,50 +97,50 @@ Czego tu szukasz hakerze?
 
 @font-face {
   font-family: "Times New Roman";
-  src: url("../font/times.ttf") format("truetype");
+  src: url("../../../_font/times.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
 }
 @font-face {
   font-family: "Times New Roman";
-  src: url("../font/timesbd.ttf") format("truetype");
+  src: url("../../../_font/timesbd.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
 }
 @font-face {
   font-family: "Times New Roman";
-  src: url("../font/timesbi.ttf") format("truetype");
+  src: url("../../../_font/timesbi.ttf") format("truetype");
   font-weight: 700;
   font-style: italic;
 }
 @font-face {
   font-family: "Times New Roman";
-  src: url("../font/timesi.ttf") format("truetype");
+  src: url("../../../_font/timesi.ttf") format("truetype");
   font-weight: 400;
   font-style: italic;
 }
 
 @font-face {
   font-family: "Verdana";
-  src: url("../font/verdana.ttf") format("truetype");
+  src: url("../../../_font/verdana.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
 }
 @font-face {
   font-family: "Verdana";
-  src: url("../font/verdanab.ttf") format("truetype");
+  src: url("../../../_font/verdanab.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
 }
 @font-face {
   font-family: "Verdana";
-  src: url("../font/verdanai.ttf") format("truetype");
+  src: url("../../../_font/verdanai.ttf") format("truetype");
   font-weight: 400;
   font-style: italic;
 }
 @font-face {
   font-family: "Verdana";
-  src: url("../font/verdanaz.ttf") format("truetype");
+  src: url("../../../_font/verdanaz.ttf") format("truetype");
   font-weight: 700;
   font-style: italic;
 }
@@ -66,7 +155,7 @@ Czego tu szukasz hakerze?
 body {
   font-family:var(--main-font);
   background: white;
-  background-image: url("../img/naroznik.png"), url("../img/naroznik_prawy.gif");
+  background-image: url("../../../_img/naroznik.png"), url("../../../_img/naroznik_prawy.gif");
   background-position: left top, right bottom;
   background-attachment: fixed;
   background-position-x: top;
